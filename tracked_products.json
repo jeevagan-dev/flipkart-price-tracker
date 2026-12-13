@@ -4,11 +4,11 @@
       "url": "https://www.flipkart.com/example-product-name/p/itm0000000000000?pid=EXAMPLEPID1234567",
       "title": null,
       "added_on": "2026-12-13T00:00:00+00:00",
-      "last_checked": "2026-12-13T06:24:48+00:00",
+      "last_checked": "2026-12-13T06:25:28+00:00",
       "last_price": null,
       "lowest_price": null,
       "highest_price": null,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "history": [],
       "last_error": "blocked: Flipkart returned a captcha / bot-check page"
     }
