@@ -2,14 +2,19 @@
   "products": [
     {
       "url": "https://www.flipkart.com/cmf-nothing-buds-2-plus-50db-hybrid-anc-hi-res-ldac-spatial-audio-6hd-mic-61-5hrs-bluetooth/p/itme41c40e044f5a?pid=ACCHBK3PCNCY8QJR&lid=LSTACCHBK3PCNCY8QJRVVVEN6&marketplace=FLIPKART",
-      "title": null,
+      "title": "CMF by Nothing Buds 2 Plus with 50dB Hybrid ANC| Hi-Res + LDAC| Spatial Audio| 6HD Mic| 61.5Hrs Bluetooth",
       "added_on": "2026-12-13T00:00:00+00:00",
-      "last_checked": null,
-      "last_price": null,
-      "lowest_price": null,
-      "highest_price": null,
+      "last_checked": "2026-12-13T06:45:13+00:00",
+      "last_price": 3299,
+      "lowest_price": 3299,
+      "highest_price": 3299,
       "consecutive_failures": 0,
-      "history": []
+      "history": [
+        {
+          "t": "2026-12-13T06:45:13+00:00",
+          "price": 3299
+        }
+      ]
     }
   ]
 }
